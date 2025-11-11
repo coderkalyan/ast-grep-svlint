@@ -1,0 +1,12 @@
+id: case-missing-default
+language: systemverilog
+rule:
+  kind: case_statement
+  not:
+    has:
+      pattern: default
+      stopBy: end
+message: Case statements must contain a 'default' item
+severity: error
+note: |
+  To avoid inferring latches, case statements in always blocks must contain a 'default' item.

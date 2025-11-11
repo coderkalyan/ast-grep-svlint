@@ -1,0 +1,11 @@
+ruleDirs:
+- /home/kalyan/Documents/ast-grep-sv/rules
+testConfigs:
+- testDir: /home/kalyan/Documents/ast-grep-sv/rule-tests
+utilDirs:
+- /home/kalyan/Documents/ast-grep-sv/utils
+customLanguages:
+  systemverilog:
+    libraryPath: systemverilog.so
+    extensions: [v, sv]
+    expandoChar: _
